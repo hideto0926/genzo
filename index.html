@@ -15,13 +15,15 @@
   <link rel="apple-touch-icon" href="assets/icon.png">
   <link rel="alternate" hreflang="ja" href="https://hideto0926.github.io/genzo/">
   <link rel="alternate" hreflang="en" href="https://hideto0926.github.io/genzo/en/">
-  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/style.css?v=20261203">
 </head>
 <body>
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="./"><img src="assets/icon.png" alt="">Darkroom Lab</a>
       <nav class="site-nav">
+        <a class="hide-sm" href="#journey">工程</a>
+        <a class="hide-sm" href="#dodge">覆い焼き</a>
         <a class="hide-sm" href="#features">特徴</a>
         <a class="hide-sm" href="privacy.html">プライバシー</a>
         <a class="lang" href="en/" hreflang="en" lang="en">English</a>
@@ -40,41 +42,98 @@
       </div>
     </section>
 
-    <section>
-      <div class="wrap">
-        <div class="kicker">How it works</div>
-        <h2 class="section-title">暗室の流れを、本物の手順で。</h2>
-        <p class="lead">カメラで撮った写真はネガになり、引き伸ばし機・現像液・定着液を通って一枚のプリントに仕上がります。光を当てる秒数も、その日の気温も、すべてが仕上がりに表れます。</p>
-        <div class="steps">
-          <div class="step"><h3>撮影する</h3><p>35mm・中判・大判からフィルムを選んで撮影。写真はネガとして記録されます。</p></div>
-          <div class="step"><h3>露光する</h3><p>引き伸ばし機でピントと倍率を合わせ、印画紙に光を当てて焼き付けます。</p></div>
-          <div class="step"><h3>現像する</h3><p>赤いセーフライトの下で現像液へ。今日の気温で現像の速さが変わります。</p></div>
-          <div class="step"><h3>定着・水洗</h3><p>時計を見ながら定着液へ。早く引き上げると白く濁った仕上がりに。</p></div>
-        </div>
-
-        <div class="shots" role="list">
-          <figure role="listitem"><img src="assets/ja_home.jpg" alt="ホーム画面" loading="lazy" width="506" height="1100"><figcaption>ホーム</figcaption></figure>
-          <figure role="listitem"><img src="assets/ja_neg.jpg" alt="ネガの一覧" loading="lazy" width="506" height="1100"><figcaption>撮った写真がネガに</figcaption></figure>
-          <figure role="listitem"><img src="assets/ja_dark.jpg" alt="引き伸ばし機の画面" loading="lazy" width="506" height="1100"><figcaption>引き伸ばし機で露光</figcaption></figure>
-          <figure role="listitem"><img src="assets/ja_fix.jpg" alt="定着の画面" loading="lazy" width="506" height="1100"><figcaption>時計を見ながら定着</figcaption></figure>
-          <figure role="listitem"><img src="assets/ja_done.jpg" alt="仕上がったプリントと講評" loading="lazy" width="506" height="1100"><figcaption>プリントと講評</figcaption></figure>
-          <figure role="listitem"><img src="assets/ja_learn.jpg" alt="暗室の教科書" loading="lazy" width="506" height="1100"><figcaption>暗室の教科書</figcaption></figure>
+    <section class="journey" id="journey" aria-labelledby="journey-title">
+      <div class="j-pin">
+        <div class="j-stage"></div>
+        <div class="wrap j-copy">
+          <h2 id="journey-title">一枚の写真が、できるまで。</h2>
+          <ol class="j-steps">
+          <li class="j-step on" id="step1">
+            <img class="j-img" src="assets/photo_lighthouse.jpg" alt="海に浮かぶ灯台のモノクロ写真" loading="lazy">
+            <div class="j-text"><h3>撮る</h3><p class="j-sub">撮った写真が、ネガになる。</p><p>35mm・中判・大判からフィルムを選んで撮影。写真は、明暗が逆になったネガとして記録されます。</p></div>
+          </li>
+          <li class="j-step" id="step2">
+            <img class="j-img" src="assets/enlarger.webp" alt="引き伸ばし機" loading="lazy">
+            <div class="j-text"><h3>焼く</h3><p class="j-sub">光を当てて、印画紙に焼く。</p><p>引き伸ばし機でピントと倍率を合わせ、何秒光を当てるかを自分で決めます。長ければ暗く、短ければ明るく。</p></div>
+          </li>
+          <li class="j-step" id="step3">
+            <img class="j-img" src="assets/hero.jpg" alt="赤い灯りの下、現像液の中で像が浮かぶプリント" loading="lazy">
+            <div class="j-text"><h3>現像</h3><p class="j-sub">赤い灯りの下で、像が現れる。</p><p>印画紙を現像液へ。真っ白な紙に、少しずつ像が浮かび上がります。現像の速さは、今日の気温で変わります。</p></div>
+          </li>
+          <li class="j-step" id="step4">
+            <img class="j-img" src="assets/photo_fixwash.jpg" alt="水洗い中のプリント" loading="lazy">
+            <div class="j-text"><h3>定着</h3><p class="j-sub">定着して、水で洗う。完成。</p><p>時計を見ながら定着液へ。早く引き上げると白く濁ります。最後まで待てば、あなたの一枚の出来上がりです。</p></div>
+          </li>
+          </ol>
+          <nav class="j-dots" aria-label="一枚の写真が、できるまで。"><a href="#step1" class=on><i>1</i><span>撮る</span></a><a href="#step2"><i>2</i><span>焼く</span></a><a href="#step3"><i>3</i><span>現像</span></a><a href="#step4"><i>4</i><span>定着</span></a></nav>
         </div>
       </div>
     </section>
 
-    <section id="features" class="safelight">
-      <div class="wrap">
-        <div class="kicker">Features</div>
-        <h2 class="section-title">手で光を操る、ということ。</h2>
-        <div class="features">
-          <div class="feature"><h3>手で影を作る「覆い焼き」</h3><p>iPhone を上向きに置き、インカメラの上に手をかざすと、その形の影が印画紙に落ちます。暗く沈んだ顔を、手で明るく起こせます。</p></div>
-          <div class="feature"><h3>3種類のフィルム</h3><p>35mm・中判 6×6 / 6×7・大判 4×5。大きいフィルムほど粒子が細かく、なめらかな階調に。</p></div>
-          <div class="feature"><h3>その日の気温が液温に</h3><p>今日の気温を現像液の温度として使います。寒い日はゆっくり、暑い日は一気に像が現れます。</p></div>
-          <div class="feature"><h3>プリントごとの講評</h3><p>露光・ピント・現像・定着を振り返る講評つき。次の一枚がもっと上手くなります。</p></div>
-          <div class="feature"><h3>暗室の教科書</h3><p>潜像、ネガとポジ、現像液のはたらき。全11章を図解で学べます。</p></div>
-          <div class="feature"><h3>作品は乾燥ロープに</h3><p>焼いたプリントはすべて保存。お気に入りだけを写真アプリに書き出せます。</p></div>
+    <section class="dodge" id="dodge">
+      <div class="wrap d-grid">
+        <div class="d-paper"><img src="assets/photo_portrait.jpg" alt="" loading="lazy"></div>
+        <div class="d-copy">
+          <h2 class="section-title">手の影で、顔を明るく。</h2>
+          <p class="lead">光を当てている間、手で影を作った所だけ明るく仕上がる。「覆い焼き」という、暗室の技です。アプリでは iPhone を上向きに置き、インカメラの上に手をかざすと、その形の影が印画紙に落ちます。</p>
+          <div class="d-panel">
+            <div class="d-head"><h3>ここで試せます</h3><div class="d-time"><span class="d-clock">7.0</span> 秒</div></div>
+            <p class="d-note" aria-live="polite" data-idle="ボタンを押すと7秒間、光が当たります。その間、明るくしたい所の上で指やマウスを動かしてください。" data-expose="影を落とした所は、明るく残ります。同じ所で止めず、小さく動かし続けるのがこつです。" data-develop="現像しています。" data-done="影を落とした所が明るくなりました。影の場所や時間を変えて、もう一度どうぞ。">ボタンを押すと7秒間、光が当たります。その間、明るくしたい所の上で指やマウスを動かしてください。</p>
+            <button type="button" class="d-btn" data-idle="光を当てる" data-expose="露光中" data-develop="現像中" data-done="もう一枚焼く">光を当てる</button>
+          </div>
         </div>
+      </div>
+    </section>
+
+    <section class="paper" id="features">
+      <div class="wrap">
+        <h2 class="section-title">本物の暗室と、同じことが起きる。</h2>
+        <div class="tools">
+          <article class="tool"><div class="tool-img"><img src="assets/tool_chemicals.jpg" alt="現像液と定着液のボトル、温度計" loading="lazy"></div><h3>その日の気温が、液温に</h3><p>今日の気温を現像液の温度として使います。寒い日はゆっくり、暑い日は一気に像が現れます。</p></article>
+          <article class="tool"><div class="tool-img"><img src="assets/tool_tank.jpg" alt="フィルム現像タンクとリール" loading="lazy"></div><h3>3種類のフィルム</h3><p>35mm・中判 6×6 / 6×7・大判 4×5。大きいフィルムほど粒子が細かく、なめらかな階調に。</p></article>
+          <article class="tool"><div class="tool-img"><img src="assets/tool_loupe.jpg" alt="折りたたみ式のルーペ" loading="lazy"></div><h3>プリントごとの講評</h3><p>露光・ピント・現像・定着を振り返る講評つき。次の一枚がもっと上手くなります。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="book">
+      <div class="wrap book-grid">
+        <div>
+          <h2 class="section-title">暗室の教科書</h2>
+          <p class="lead">なぜ、光が当たった所は黒くなるのか。潜像、ネガとポジ、現像液のはたらき。フィルム写真の原理を、全11章の図解で学べます。</p>
+        </div>
+        <img class="book-phone" src="assets/ja_learn.jpg" alt="アプリの「暗室の教科書」の画面" loading="lazy" width="506" height="1100">
+      </div>
+    </section>
+
+    <section class="drying">
+      <div class="wrap">
+        <h2 class="section-title">焼いた一枚は、乾燥ロープに。</h2>
+        <p class="lead">プリントはすべて保存されます。お気に入りだけを写真アプリに書き出せます。</p>
+      </div>
+      <div class="dry-stage" role="img" aria-label="乾燥ロープに吊るされた、灯台・女性・古城のモノクロプリント">
+        <div class="dry-fallback" aria-hidden="true"><img src="assets/photo_lighthouse.jpg" alt="" loading="lazy"><img src="assets/photo_portrait.jpg" alt="" loading="lazy"><img src="assets/photo_castle.jpg" alt="" loading="lazy"></div>
+      </div>
+    </section>
+
+    <section class="screens">
+      <div class="wrap">
+        <h2 class="section-title">アプリの画面</h2>
+        <div class="shots" role="list">
+          <figure role="listitem"><img src="assets/ja_home.jpg" alt="ホーム" loading="lazy" width="506" height="1100"><figcaption>ホーム</figcaption></figure>
+          <figure role="listitem"><img src="assets/ja_neg.jpg" alt="撮った写真がネガに" loading="lazy" width="506" height="1100"><figcaption>撮った写真がネガに</figcaption></figure>
+          <figure role="listitem"><img src="assets/ja_dark.jpg" alt="引き伸ばし機で露光" loading="lazy" width="506" height="1100"><figcaption>引き伸ばし機で露光</figcaption></figure>
+          <figure role="listitem"><img src="assets/ja_fix.jpg" alt="時計を見ながら定着" loading="lazy" width="506" height="1100"><figcaption>時計を見ながら定着</figcaption></figure>
+          <figure role="listitem"><img src="assets/ja_done.jpg" alt="プリントと講評" loading="lazy" width="506" height="1100"><figcaption>プリントと講評</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap">
+        <h2 class="section-title">今夜、暗室へ。</h2>
+        <p class="lead">薬品も、暗い部屋もいりません。iPhone だけで始められます。</p>
+        <a class="badge" href="https://apps.apple.com/jp/app/darkroom-lab/id6818210018" aria-label="App Store でダウンロード"><span><small>ダウンロードは</small>App Store から</span></a>
       </div>
     </section>
   </main>
@@ -90,5 +149,6 @@
   </footer>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
   <script src="assets/hero3d.js" data-image="assets/hero.jpg" defer></script>
+  <script src="assets/darkroom3d.js?v=20261203" data-assets="assets/" defer></script>
 </body>
 </html>

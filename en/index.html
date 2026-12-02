@@ -15,13 +15,15 @@
   <link rel="apple-touch-icon" href="../assets/icon.png">
   <link rel="alternate" hreflang="ja" href="https://hideto0926.github.io/genzo/">
   <link rel="alternate" hreflang="en" href="https://hideto0926.github.io/genzo/en/">
-  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/style.css?v=20261203">
 </head>
 <body>
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="./"><img src="../assets/icon.png" alt="">Darkroom Lab</a>
       <nav class="site-nav">
+        <a class="hide-sm" href="#journey">Process</a>
+        <a class="hide-sm" href="#dodge">Dodging</a>
         <a class="hide-sm" href="#features">Features</a>
         <a class="hide-sm" href="privacy.html">Privacy</a>
         <a class="lang" href="../" hreflang="ja" lang="ja">日本語</a>
@@ -40,41 +42,98 @@
       </div>
     </section>
 
-    <section>
-      <div class="wrap">
-        <div class="kicker">How it works</div>
-        <h2 class="section-title">The real darkroom workflow.</h2>
-        <p class="lead">The photos you take become negatives, then pass through the enlarger, developer and fixer to become a single print. How long you expose, even the temperature that day — it all shows in the result.</p>
-        <div class="steps">
-          <div class="step"><h3>Shoot</h3><p>Choose 35mm, medium or large format film and shoot. Your photos are recorded as negatives.</p></div>
-          <div class="step"><h3>Expose</h3><p>Set focus and magnification on the enlarger, then shine light to print onto paper.</p></div>
-          <div class="step"><h3>Develop</h3><p>Into the developer under the red safelight. Today's temperature changes how fast it develops.</p></div>
-          <div class="step"><h3>Fix &amp; Wash</h3><p>Into the fixer while watching the clock. Lift it out too early and the print turns cloudy.</p></div>
-        </div>
-
-        <div class="shots" role="list">
-          <figure role="listitem"><img src="../assets/en_home.jpg" alt="Home screen" loading="lazy" width="506" height="1100"><figcaption>Home</figcaption></figure>
-          <figure role="listitem"><img src="../assets/en_neg.jpg" alt="Negatives" loading="lazy" width="506" height="1100"><figcaption>Your photos as negatives</figcaption></figure>
-          <figure role="listitem"><img src="../assets/en_dark.jpg" alt="Enlarger screen" loading="lazy" width="506" height="1100"><figcaption>Expose with the enlarger</figcaption></figure>
-          <figure role="listitem"><img src="../assets/en_fix.jpg" alt="Fixing screen" loading="lazy" width="506" height="1100"><figcaption>Fix by the clock</figcaption></figure>
-          <figure role="listitem"><img src="../assets/en_done.jpg" alt="Finished print with critique" loading="lazy" width="506" height="1100"><figcaption>Your print and critique</figcaption></figure>
-          <figure role="listitem"><img src="../assets/en_learn.jpg" alt="The Darkroom Handbook" loading="lazy" width="506" height="1100"><figcaption>The Darkroom Handbook</figcaption></figure>
+    <section class="journey" id="journey" aria-labelledby="journey-title">
+      <div class="j-pin">
+        <div class="j-stage"></div>
+        <div class="wrap j-copy">
+          <h2 id="journey-title">How a photograph is made.</h2>
+          <ol class="j-steps">
+          <li class="j-step on" id="step1">
+            <img class="j-img" src="../assets/photo_lighthouse.jpg" alt="Black-and-white photo of a lighthouse at sea" loading="lazy">
+            <div class="j-text"><h3>Shoot</h3><p class="j-sub">Your photo becomes a negative.</p><p>Choose 35mm, medium or large format film and shoot. Each photo is recorded as a negative, with light and dark reversed.</p></div>
+          </li>
+          <li class="j-step" id="step2">
+            <img class="j-img" src="../assets/enlarger.webp" alt="A photographic enlarger" loading="lazy">
+            <div class="j-text"><h3>Print</h3><p class="j-sub">Expose it onto paper.</p><p>Set focus and magnification on the enlarger, then decide how many seconds of light to give. Longer is darker, shorter is lighter.</p></div>
+          </li>
+          <li class="j-step" id="step3">
+            <img class="j-img" src="../assets/hero.jpg" alt="A print developing in a tray under a red safelight" loading="lazy">
+            <div class="j-text"><h3>Develop</h3><p class="j-sub">It appears under the safelight.</p><p>Slide the paper into the developer and an image slowly rises from blank white. Today's temperature changes how fast it comes.</p></div>
+          </li>
+          <li class="j-step" id="step4">
+            <img class="j-img" src="../assets/photo_fixwash.jpg" alt="A print being washed" loading="lazy">
+            <div class="j-text"><h3>Fix</h3><p class="j-sub">Fix, wash, done.</p><p>Into the fixer while you watch the clock. Lift it out too early and it turns cloudy. Wait it out and the print is yours.</p></div>
+          </li>
+          </ol>
+          <nav class="j-dots" aria-label="How a photograph is made."><a href="#step1" class=on><i>1</i><span>Shoot</span></a><a href="#step2"><i>2</i><span>Print</span></a><a href="#step3"><i>3</i><span>Develop</span></a><a href="#step4"><i>4</i><span>Fix</span></a></nav>
         </div>
       </div>
     </section>
 
-    <section id="features" class="safelight">
-      <div class="wrap">
-        <div class="kicker">Features</div>
-        <h2 class="section-title">Shaping light with your hands.</h2>
-        <div class="features">
-          <div class="feature"><h3>Dodge with your hand</h3><p>Lay your iPhone face up and hold your hand over the front camera — its shadow falls on the paper. Bring a face out of the shadows by hand.</p></div>
-          <div class="feature"><h3>Three film formats</h3><p>35mm, medium format 6×6 / 6×7 and large format 4×5. Larger film means finer grain and smoother tones.</p></div>
-          <div class="feature"><h3>Today's weather, in the tray</h3><p>The day's air temperature becomes the developer temperature. On cold days the image appears slowly; on hot days, all at once.</p></div>
-          <div class="feature"><h3>A critique for every print</h3><p>Review exposure, focus, development and fixing after each print, and make the next one better.</p></div>
-          <div class="feature"><h3>The Darkroom Handbook</h3><p>Latent images, negatives and positives, how developer works — eleven illustrated chapters.</p></div>
-          <div class="feature"><h3>Prints on the drying line</h3><p>Every print is kept. Export only your favorites to the Photos app.</p></div>
+    <section class="dodge" id="dodge">
+      <div class="wrap d-grid">
+        <div class="d-paper"><img src="../assets/photo_portrait.jpg" alt="" loading="lazy"></div>
+        <div class="d-copy">
+          <h2 class="section-title">Brighten a face with your shadow.</h2>
+          <p class="lead">While the light is on, wherever your hand casts a shadow stays lighter. Printers call it dodging. In the app, lay your iPhone face up and hold your hand over the front camera, and its shadow falls on the paper.</p>
+          <div class="d-panel">
+            <div class="d-head"><h3>Try it here</h3><div class="d-time"><span class="d-clock">7.0</span> sec</div></div>
+            <p class="d-note" aria-live="polite" data-idle="Press the button for seven seconds of light. While it is on, move your finger or mouse over the areas you want brighter." data-expose="Shaded areas stay light. Keep the shadow moving in small circles for a natural result." data-develop="Developing." data-done="The areas you shaded came out brighter. Change where and how long you shade, and print another.">Press the button for seven seconds of light. While it is on, move your finger or mouse over the areas you want brighter.</p>
+            <button type="button" class="d-btn" data-idle="Turn on the light" data-expose="Exposing" data-develop="Developing" data-done="Print another">Turn on the light</button>
+          </div>
         </div>
+      </div>
+    </section>
+
+    <section class="paper" id="features">
+      <div class="wrap">
+        <h2 class="section-title">What happens in a real darkroom happens here.</h2>
+        <div class="tools">
+          <article class="tool"><div class="tool-img"><img src="../assets/tool_chemicals.jpg" alt="Bottles of developer and fixer with a thermometer" loading="lazy"></div><h3>Today's weather, in the tray</h3><p>The day's air temperature becomes the developer temperature. On cold days the image appears slowly; on hot days, all at once.</p></article>
+          <article class="tool"><div class="tool-img"><img src="../assets/tool_tank.jpg" alt="Film developing tank and reel" loading="lazy"></div><h3>Three film formats</h3><p>35mm, medium format 6×6 / 6×7 and large format 4×5. Larger film means finer grain and smoother tones.</p></article>
+          <article class="tool"><div class="tool-img"><img src="../assets/tool_loupe.jpg" alt="A folding loupe" loading="lazy"></div><h3>A critique for every print</h3><p>Review exposure, focus, development and fixing after each print, and make the next one better.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="book">
+      <div class="wrap book-grid">
+        <div>
+          <h2 class="section-title">The Darkroom Handbook</h2>
+          <p class="lead">Why does paper turn black where light touches it? Latent images, negatives and positives, how developer works: the principles of film photography in eleven illustrated chapters.</p>
+        </div>
+        <img class="book-phone" src="../assets/en_learn.jpg" alt="The Darkroom Handbook in the app" loading="lazy" width="506" height="1100">
+      </div>
+    </section>
+
+    <section class="drying">
+      <div class="wrap">
+        <h2 class="section-title">Every print goes on the line.</h2>
+        <p class="lead">All your prints are kept. Export only your favorites to the Photos app.</p>
+      </div>
+      <div class="dry-stage" role="img" aria-label="Black-and-white prints of a lighthouse, a woman and a castle hanging on a drying line">
+        <div class="dry-fallback" aria-hidden="true"><img src="../assets/photo_lighthouse.jpg" alt="" loading="lazy"><img src="../assets/photo_portrait.jpg" alt="" loading="lazy"><img src="../assets/photo_castle.jpg" alt="" loading="lazy"></div>
+      </div>
+    </section>
+
+    <section class="screens">
+      <div class="wrap">
+        <h2 class="section-title">Inside the app</h2>
+        <div class="shots" role="list">
+          <figure role="listitem"><img src="../assets/en_home.jpg" alt="Home" loading="lazy" width="506" height="1100"><figcaption>Home</figcaption></figure>
+          <figure role="listitem"><img src="../assets/en_neg.jpg" alt="Your photos as negatives" loading="lazy" width="506" height="1100"><figcaption>Your photos as negatives</figcaption></figure>
+          <figure role="listitem"><img src="../assets/en_dark.jpg" alt="Expose with the enlarger" loading="lazy" width="506" height="1100"><figcaption>Expose with the enlarger</figcaption></figure>
+          <figure role="listitem"><img src="../assets/en_fix.jpg" alt="Fix by the clock" loading="lazy" width="506" height="1100"><figcaption>Fix by the clock</figcaption></figure>
+          <figure role="listitem"><img src="../assets/en_done.jpg" alt="Your print and critique" loading="lazy" width="506" height="1100"><figcaption>Your print and critique</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap">
+        <h2 class="section-title">Step into the darkroom tonight.</h2>
+        <p class="lead">No chemicals, no dark room. All you need is your iPhone.</p>
+        <a class="badge" href="https://apps.apple.com/us/app/darkroom-lab/id6818210018" aria-label="Download on the App Store"><span><small>Download on the</small>App Store</span></a>
       </div>
     </section>
   </main>
@@ -90,5 +149,6 @@
   </footer>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
   <script src="../assets/hero3d.js" data-image="../assets/hero.jpg" defer></script>
+  <script src="../assets/darkroom3d.js?v=20261203" data-assets="../assets/" defer></script>
 </body>
 </html>
