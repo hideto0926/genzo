@@ -24,8 +24,19 @@
 <meta name="twitter:image" content="https://hideto0926.github.io/genzo/assets/og-card.png">
 <meta name="twitter:title" content="Darkroom Lab">
 <meta name="twitter:description" content="撮る・焼く・現像する。フィルム写真の暗室を、iPhoneで。">
+<style>
+#hideto-apps-home{position:fixed;bottom:calc(14px + env(safe-area-inset-bottom,0px));left:calc(14px + env(safe-area-inset-left,0px));z-index:90;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;width:max-content;padding:0 15px;border:1px solid #ffffff70;border-radius:32px;color:white;background:#182033;box-shadow:0 3px 14px #0003;font:600 14px/1.3 system-ui,sans-serif;letter-spacing:.01em;text-decoration:none;white-space:nowrap;touch-action:manipulation}
+#hideto-apps-home svg{display:block;width:18px;height:18px;fill:none;stroke:currentColor}
+#hideto-apps-home:hover{background:#324264}
+#hideto-apps-home:focus-visible{outline:3px solid #149fff;outline-offset:3px}
+#hideto-apps-home:active{transform:scale(.97)}
+#hideto-apps-home .ha-en,html:lang(en) #hideto-apps-home .ha-ja,html[data-lang="en"] #hideto-apps-home .ha-ja{display:none}
+html:lang(en) #hideto-apps-home .ha-en,html[data-lang="en"] #hideto-apps-home .ha-en{display:inline}
+@media print{#hideto-apps-home,#ha-clearance{display:none}}
+</style>
 </head>
 <body>
+<a id="hideto-apps-home" href="https://hideto0926.github.io/" target="_self"><svg aria-hidden="true" viewBox="0 0 24 24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span class="ha-ja">アプリ一覧</span><span class="ha-en">All apps</span></a>
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="./"><img src="assets/icon.png" alt="">Darkroom Lab</a>
@@ -163,5 +174,6 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
   <script src="assets/hero3d.js" data-image="assets/hero.jpg" defer></script>
   <script src="assets/darkroom3d.js?v=20261203" data-assets="assets/" defer></script>
+<div id="ha-clearance" aria-hidden="true" style="height:calc(74px + env(safe-area-inset-bottom,0px))"></div>
 </body>
 </html>
